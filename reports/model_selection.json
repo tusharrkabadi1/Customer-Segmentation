@@ -1,0 +1,47 @@
+{
+    "algorithm": "K-Means",
+    "k": 4,
+    "silhouette": 0.27526598953055625,
+    "davies_bouldin": 1.2712349324770806,
+    "calinski_harabasz": 1977.6662311649552,
+    "stability_ari_mean": 0.9716253945580189,
+    "stability_ari_std": 0.011885469809250152,
+    "pca_explained_variance": [
+        0.4581632186808727,
+        0.20208602734419467
+    ],
+    "scaled_centroids": {
+        "Lapsed Customers": {
+            "recency_days": 0.856,
+            "frequency": -0.608,
+            "monetary": -0.68,
+            "avg_order_value": -0.417,
+            "tenure_days": 0.261,
+            "return_rate": -0.549
+        },
+        "New Customers": {
+            "recency_days": -0.594,
+            "frequency": -0.501,
+            "monetary": -0.34,
+            "avg_order_value": 0.046,
+            "tenure_days": -1.379,
+            "return_rate": -0.382
+        },
+        "Champions": {
+            "recency_days": -0.739,
+            "frequency": 1.176,
+            "monetary": 1.114,
+            "avg_order_value": 0.474,
+            "tenure_days": 0.688,
+            "return_rate": 0.16
+        },
+        "High-Return Customers": {
+            "recency_days": 0.505,
+            "frequency": -0.162,
+            "monetary": -0.117,
+            "avg_order_value": -0.054,
+            "tenure_days": 0.245,
+            "return_rate": 1.905
+        }
+    }
+}
