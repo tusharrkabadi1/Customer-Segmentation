@@ -1,0 +1,11 @@
+{
+    "calibration_end": "2011-06-10",
+    "window_end": "2011-12-10",
+    "customers": 4944,
+    "overall_purchase_rate": 0.5202265372168284,
+    "best_segment": "Champions",
+    "best_purchase_rate": 0.8232558139534883,
+    "worst_segment": "Lapsed Customers",
+    "worst_purchase_rate": 0.30180180180180183,
+    "best_vs_worst_ratio": 2.727802846233946
+}

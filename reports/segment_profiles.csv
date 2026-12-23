@@ -1,0 +1,5 @@
+segment,customers,recency_days,frequency,monetary,avg_order_value,tenure_days,return_rate,revenue,customer_share,revenue_share,action
+Champions,1733,26.0,10.0,3690.6,361.736,666.0,0.014643188265716964,13972849.46,0.2961380724538619,0.818630448937422,"Reward and retain: VIP perks, early access to new ranges, referral asks."
+New Customers,1375,36.0,2.0,609.85,283.68,126.0,0.004677870671924219,1133201.61,0.2349624060150376,0.06639113556519412,Onboard: welcome series and a second-order incentive to build the habit.
+Lapsed Customers,2029,397.0,2.0,364.24,204.99166666666667,550.0,0.0008882128244625164,1041318.02,0.3467190704032809,0.06100793117678285,Low-cost reactivation: occasional broad campaigns; don't overspend here.
+High-Return Customers,715,245.0,3.0,851.37,269.35,564.0,0.10657890228210615,921198.88,0.12218045112781954,0.053970484320601156,"Fix the cause: review return reasons, product descriptions and sizing; avoid blanket discounts."
